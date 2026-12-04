@@ -25,7 +25,7 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
     <tr>
       <td>10:00 - 11:00</td>
       <td>Sharing less, learning more: synthetic data and federated learning as approaches to sensitive data</td>
-      <td>Open meeting; joining details to be confirmed</td>
+      <td>Open meeting; <a href="https://uib.zoom.us/j/66506506142?pwd=qxDdmY1JYyhayeOB5fnXREbyN71TYT.1">Zoom meeting</a></td>
       <td>
         <p>Sharing research data contributes to transparency, reproducibility and scientific discovery, but sensitive data containing personal information cannot always be shared openly. How can researchers collaborate and generate knowledge while protecting privacy? This webinar explores synthetic data, which uses statistical or AI-based methods to generate artificial data that mimic real datasets, and federated learning, which trains machine-learning models across distributed datasets without moving or sharing the underlying data. Join us to explore the opportunities, challenges and practical realities of these privacy-preserving technologies.</p>
         <p><strong>Format:</strong> Webinar<br>
@@ -164,6 +164,52 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
         <strong>Prior knowledge:</strong> None required.</p>
       </td>
       <td><strong>Speakers:</strong> Rosa Lönneborg (KTH), Therese Tikkanen (Chalmers) and André Jernung (SND)</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+## Thursday 11 February
+
+<table class="agenda">
+  <thead>
+    <tr>
+      <th>Time (CET)</th>
+      <th>Activity</th>
+      <th>Where to go</th>
+      <th>Event details</th>
+      <th>Organisers/Speakers</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>13:30 - 14:00</td>
+      <td>FAIR &amp; CARE in making accessible critically vulnerable cultural heritage - The case of the Sudan collection</td>
+      <td><a href="https://uib.zoom.us/j/69493654825?pwd=1k5GerwIrGJwHdIPciFxmPyqBrwFCe.1">Zoom meeting</a></td>
+      <td>
+        <p>Cultural heritage is vital to preserving human history, but geopolitical instability and technological challenges threaten the preservation and dissemination of heritage collections. This talk focuses on making threatened cultural heritage and endangered archives accessible, both physically and digitally, through the Sudan collection at the University Library, University of Bergen. Copies of manuscripts produced during fieldwork in Sudan in the 1970s and 1980s have in many cases become the only witnesses to original documents that have since been lost. The presentation addresses how to handle with care both physical and digital copies of original documents that may no longer exist.</p>
+        <p><strong>Format:</strong> Talk<br>
+        <strong>Audience:</strong> Researchers, librarians, archivists and curators.<br>
+        <strong>Prior knowledge:</strong> None required.</p>
+      </td>
+      <td><strong>Speaker:</strong> Alexandros Tsakos, Senior Academic Librarian at the University Library, University of Bergen, responsible for development of the humanities and cultural history collections, with a particular focus on the Sudan collection.<br>
+        <strong>Facilitator:</strong> Nivedita Gangopadhyay<br>
+        <strong>Organisers:</strong> Nivedita Gangopadhyay and Emma Josefin Ölander Aadland, Digital Labs, University Library, University of Bergen</td>
+    </tr>
+    <tr>
+      <td>14:00 - 14:30</td>
+      <td>The care of digital twins as art and/or craft - digitizing living cultural craft heritage</td>
+      <td><a href="https://uib.zoom.us/j/69493654825?pwd=1k5GerwIrGJwHdIPciFxmPyqBrwFCe.1">Zoom meeting</a></td>
+      <td>
+        <p>This talk explores the digitization of fragile historical collections, with a focus on handling them with care. OsloMet's Department of Art, Design and Drama holds a historical collection built over 150 years, including textiles, material samples, garments, patterns, teaching materials and student works. Some of the craft techniques represented are red-listed and at risk of disappearing from contemporary craft culture. As part of the Mishmash Centre for AI and Creativity, a digitization project is considering how digital twins can be handled with care in relation to the cultural production and provenance of the artefacts, using FAIR and CARE frameworks.</p>
+        <p><strong>Format:</strong> Talk<br>
+        <strong>Audience:</strong> Researchers, librarians, archivists and curators.<br>
+        <strong>Prior knowledge:</strong> None required.</p>
+      </td>
+      <td><strong>Speaker:</strong> Camilla Holm Soelseth, research librarian at OsloMet and part of the team digitizing its historical collection. She holds a PhD in library and information science, focusing on digital methods and digital humanities, and is interested in preserving and disseminating living folk culture as digital culture.<br>
+        <strong>Facilitator:</strong> Nivedita Gangopadhyay<br>
+        <strong>Organisers:</strong> Nivedita Gangopadhyay and Emma Josefin Ölander Aadland, Digital Labs, University Library, University of Bergen</td>
     </tr>
   </tbody>
 </table>
