@@ -9,6 +9,103 @@ The 2027 programme is being planned. Dates, times and joining details may change
 
 Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% link 2026/agenda.md %}).
 
+<section class="agenda-week" aria-labelledby="agenda-week-title">
+  <div class="agenda-week__header">
+    <div>
+      <span class="agenda-week__eyebrow" id="agenda-week-title">AGENDA OVERVIEW</span>
+      <p>Select a session to jump to its full details below · all times CET</p>
+    </div>
+    <span class="agenda-week__range">8–12 February 2027</span>
+  </div>
+  <div class="agenda-week__scroll">
+    <div class="agenda-week__days">
+      <section class="agenda-week__day">
+        <a class="agenda-week__day-heading" href="#monday-8-february"><span>Mon</span><strong>8 Feb</strong></a>
+        <a class="agenda-week__event" href="#event-sharing-less">
+          <time>10:00–11:00</time>
+          <strong>Sharing less, learning more</strong>
+          <span>Synthetic data and federated learning</span>
+          <small><b>Org</b> · NTNU · UiB</small>
+        </a>
+        <a class="agenda-week__event" href="#event-amnesia">
+          <time>12:00–13:00</time>
+          <strong>Anonymizing research data with Amnesia</strong>
+          <small><b>Org</b> · DTU</small>
+        </a>
+      </section>
+      <section class="agenda-week__day">
+        <a class="agenda-week__day-heading" href="#tuesday-9-february"><span>Tue</span><strong>9 Feb</strong></a>
+        <a class="agenda-week__event" href="#event-fair-wizard-collaboration">
+          <time>10:00–10:45</time>
+          <strong>Making one size fit all</strong>
+          <span>FAIR Wizard Norway</span>
+          <small><b>Org</b> · UiO · RDA/NDSN</small>
+        </a>
+        <a class="agenda-week__event" href="#event-fair-wizard-workshop">
+          <time>11:00–11:45</time>
+          <strong>Start using FAIR Wizard Norway</strong>
+          <small><b>Org</b> · UiO · RDA/NDSN</small>
+        </a>
+        <a class="agenda-week__event" href="#event-sami">
+          <time>13:00–13:45</time>
+          <strong>Sámi research data</strong>
+          <span>Governance, sovereignty and CARE</span>
+          <small><b>Org</b> · UiO · RDA/NDSN</small>
+        </a>
+      </section>
+      <section class="agenda-week__day">
+        <a class="agenda-week__day-heading" href="#wednesday-10-february"><span>Wed</span><strong>10 Feb</strong></a>
+        <a class="agenda-week__event" href="#event-sustainability">
+          <time>10:00–10:45</time>
+          <strong>Sustainability, Community and Security</strong>
+          <span>Research data infrastructure in the age of AI</span>
+          <small><b>Org</b> · UiO · RDA/NDSN</small>
+        </a>
+        <a class="agenda-week__event" href="#event-dare">
+          <time>12:00–12:45</time>
+          <strong>Handle with extra care</strong>
+          <span>Abuse prevention data infrastructure</span>
+          <small><b>Org</b> · Karolinska</small>
+        </a>
+        <a class="agenda-week__event" href="#event-trustworthy-data">
+          <time>13:00–14:00</time>
+          <strong>Where is the data ending up?</strong>
+          <span>Finding trustworthy data later</span>
+          <small><b>Org</b> · KTH · Chalmers · SND</small>
+        </a>
+      </section>
+      <section class="agenda-week__day">
+        <a class="agenda-week__day-heading" href="#thursday-11-february"><span>Thu</span><strong>11 Feb</strong></a>
+        <a class="agenda-week__event" href="#event-sudan-collection">
+          <time>13:30–14:00</time>
+          <strong>FAIR &amp; CARE and the Sudan collection</strong>
+          <small><b>Org</b> · UiB</small>
+        </a>
+        <a class="agenda-week__event" href="#event-digital-twins">
+          <time>14:00–14:30</time>
+          <strong>Care of digital twins</strong>
+          <span>Living cultural craft heritage</span>
+          <small><b>Org</b> · OsloMet · UiB</small>
+        </a>
+      </section>
+      <section class="agenda-week__day">
+        <a class="agenda-week__day-heading" href="#friday-12-february"><span>Fri</span><strong>12 Feb</strong></a>
+        <a class="agenda-week__event" href="#event-ki-publishing">
+          <time>12:00–13:00</time>
+          <strong>Publishing sensitive data</strong>
+          <span>Karolinska Institutet Data Repository</span>
+          <small><b>Org</b> · Karolinska</small>
+        </a>
+      </section>
+    </div>
+  </div>
+  <div class="agenda-week__tba">
+    <strong>Dates and times to be announced</strong>
+    <a href="#event-good-practice">Good practice when recording and transcribing interviews <small><b>Org</b> · KTH</small></a>
+    <a href="#event-ai-ready">AI-ready data to enable collaborations across fields <small><b>Org</b> · SciLifeLab · Uppsala</small></a>
+  </div>
+</section>
+
 ## Monday 8 February
 
 <table class="agenda">
@@ -22,7 +119,7 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
     </tr>
   </thead>
   <tbody>
-    <tr>
+    <tr id="event-sharing-less">
       <td>10:00 - 11:00</td>
       <td>Sharing less, learning more: synthetic data and federated learning as approaches to sensitive data</td>
       <td>Open meeting; <a href="https://uib.zoom.us/j/66506506142?pwd=qxDdmY1JYyhayeOB5fnXREbyN71TYT.1">Zoom meeting</a></td>
@@ -35,7 +132,7 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
       <td><strong>Speakers:</strong> Qinyi Liu (UiB) and a speaker from NTNU to be confirmed. Qinyi Liu is an Assistant Professor at the City University of Macau specializing in trustworthy AI and educational data; her research examines synthetic data and privacy-enhancing technologies.<br>
         <strong>Co-organisers:</strong> Emma (NTNU), Nivedita (UiB)</td>
     </tr>
-    <tr>
+    <tr id="event-amnesia">
       <td>12:00 - 13:00</td>
       <td>Anonymizing research data with Amnesia</td>
       <td><a href="https://dtudk.zoom.us/j/61471652223">Zoom meeting</a></td>
@@ -66,7 +163,7 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
     </tr>
   </thead>
   <tbody>
-    <tr>
+    <tr id="event-fair-wizard-collaboration">
       <td>10:00 - 10:45</td>
       <td>Making one size fit all - The national collaboration behind FAIR Wizard Norway</td>
       <td><a href="https://uio.zoom.us/j/63661379513?pwd=bfbaSnugtUuR8XNcPyVwX5BPWRKA5n.1">Zoom meeting</a></td>
@@ -80,7 +177,7 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
         <strong>Facilitator:</strong> Live Kvale (UiO)<br>
         <strong>Co-organisers:</strong> Research Data Alliance Norway, group for training and outreach, and Nordic Data Stewardship Network (NDSN)</td>
     </tr>
-    <tr>
+    <tr id="event-fair-wizard-workshop">
       <td>11:00 - 11:45</td>
       <td>Start using FAIR Wizard Norway</td>
       <td><a href="https://uio.zoom.us/j/63661379513?pwd=bfbaSnugtUuR8XNcPyVwX5BPWRKA5n.1">Zoom meeting</a></td>
@@ -94,7 +191,7 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
         <strong>Facilitator:</strong> Live Kvale (UiO)<br>
         <strong>Co-organisers:</strong> Research Data Alliance Norway, group for training and outreach, and Nordic Data Stewardship Network (NDSN)</td>
     </tr>
-    <tr>
+    <tr id="event-sami">
       <td>13:00 - 13:45</td>
       <td>Sámi research data – governance, sovereignty and the CARE principles</td>
       <td><a href="https://uio.zoom.us/j/62485542097?pwd=uthy7y8RcKA7aRl1ZUUKzC5UWinZd7.1">Zoom meeting</a></td>
@@ -126,7 +223,7 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
     </tr>
   </thead>
   <tbody>
-    <tr>
+    <tr id="event-sustainability">
       <td>10:00 - 10:45</td>
       <td>Sustainability, Community and Security; Research Data Infrastructure in the Age of AI</td>
       <td><a href="https://uio.zoom.us/j/66829257611?pwd=5QU3QDZmkInNMbObcxez6rNhWzaMvc.1">Zoom meeting</a></td>
@@ -140,7 +237,7 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
         <strong>Facilitator:</strong> Live Kvale (UiO)<br>
         <strong>Co-organisers:</strong> Research Data Alliance Norway, group for training and outreach, and Nordic Data Stewardship Network (NDSN)</td>
     </tr>
-    <tr>
+    <tr id="event-dare">
       <td>12:00 - 12:45</td>
       <td>Handle with extra care - Lessons learned from building a research infrastructure for abuse prevention data</td>
       <td><a href="https://ki-se.zoom.us/j/68874023367">Zoom meeting</a></td>
@@ -153,7 +250,7 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
       </td>
       <td><strong>Speakers:</strong> <a href="https://ki.se/en/people/lisa-andersson">Lisa Andersson</a>, <a href="https://ki.se/en/people/maria-breide">Maria Breide</a> and <a href="https://ki.se/en/people/helena-skyllberg">Helena Skyllberg</a>, Karolinska Institutet</td>
     </tr>
-    <tr>
+    <tr id="event-trustworthy-data">
       <td>13:00 - 14:00</td>
       <td>Where is the data ending up and how is it taken care of so I can find trustworthy data later?</td>
       <td><a href="https://kth-se.zoom.us/j/62262924176">Zoom meeting</a></td>
@@ -183,7 +280,7 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
     </tr>
   </thead>
   <tbody>
-    <tr>
+    <tr id="event-sudan-collection">
       <td>13:30 - 14:00</td>
       <td>FAIR &amp; CARE in making accessible critically vulnerable cultural heritage - The case of the Sudan collection</td>
       <td><a href="https://uib.zoom.us/j/69493654825?pwd=1k5GerwIrGJwHdIPciFxmPyqBrwFCe.1">Zoom meeting</a></td>
@@ -197,7 +294,7 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
         <strong>Facilitator:</strong> Nivedita Gangopadhyay<br>
         <strong>Organisers:</strong> Nivedita Gangopadhyay and Emma Josefin Ölander Aadland, Digital Labs, University Library, University of Bergen</td>
     </tr>
-    <tr>
+    <tr id="event-digital-twins">
       <td>14:00 - 14:30</td>
       <td>The care of digital twins as art and/or craft - digitizing living cultural craft heritage</td>
       <td><a href="https://uib.zoom.us/j/69493654825?pwd=1k5GerwIrGJwHdIPciFxmPyqBrwFCe.1">Zoom meeting</a></td>
@@ -229,7 +326,7 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
     </tr>
   </thead>
   <tbody>
-    <tr>
+    <tr id="event-ki-publishing">
       <td>12:00 - 13:00</td>
       <td>To publish sensitive data in the Karolinska Institutet Data Repository - challenges and opportunities</td>
       <td><a href="https://ki-se.zoom.us/j/68874023367">Zoom meeting</a></td>
@@ -259,14 +356,14 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
     </tr>
   </thead>
   <tbody>
-    <tr>
+    <tr id="event-good-practice">
       <td>To be announced</td>
       <td>Good practice when recording and transcribing interviews - guidance for digital workflows used in local communities</td>
       <td>Joining details to be confirmed</td>
       <td><strong>Description excerpt:</strong> Describing the effort of developing guidance to support communities working with qualitative data analysis. From high level national policy to something that would work for the local community practice, encouraging community engagement in adapting the guidance.</td>
       <td><strong>Speaker:</strong> Rosa Lönneborg (KTH)</td>
     </tr>
-    <tr>
+    <tr id="event-ai-ready">
       <td>To be announced</td>
       <td>AI-ready data to enable collaborations across fields</td>
       <td>Joining details to be confirmed</td>
