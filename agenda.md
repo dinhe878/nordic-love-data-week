@@ -12,8 +12,7 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
 <section class="agenda-week" aria-labelledby="agenda-week-title">
   <div class="agenda-week__header">
     <div>
-      <span class="agenda-week__eyebrow">Agenda overview</span>
-      <h2 id="agenda-week-title">Week at a glance</h2>
+      <span class="agenda-week__eyebrow" id="agenda-week-title">AGENDA OVERVIEW</span>
       <p>Select a session to jump to its full details below · all times CET</p>
     </div>
     <span class="agenda-week__range">8–12 February 2027</span>

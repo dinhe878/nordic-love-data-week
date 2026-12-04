@@ -493,10 +493,11 @@ ul.grid {
 }
 
 .agenda-week__eyebrow {
+  display: block;
   color: #8e1713;
-  font-size: 0.7rem;
+  font-size: 1.1rem;
   font-weight: 800;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
