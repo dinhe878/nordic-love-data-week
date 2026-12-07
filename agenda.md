@@ -396,7 +396,11 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
       <td>To be announced</td>
       <td>AI-ready data to enable collaborations across fields</td>
       <td>Joining details to be confirmed</td>
-      <td>Modern machine learning methods open up opportunities for new discoveries, especially when researchers collaborate across fields. For example, a biologist may have collected a novel dataset and collaborate with an ML engineer to build new models. In this session, we will focus on AI-ready data – what it means in practice and how to prepare datasets so they can be shared, understood, and reliably used for AI applications.</td>
+      <td>
+        <p>Modern machine learning methods open up opportunities for new discoveries, especially when researchers collaborate across fields. For example, a biologist may have collected a novel dataset and collaborate with an ML engineer to build new models. In this session, we will focus on AI-ready data – what it means in practice and how to prepare datasets so they can be shared, understood, and reliably used for AI applications.</p>
+        <p><strong>Format:</strong> Webinar<br>
+        <strong>Audience:</strong> Researchers and research support staff.</p>
+      </td>
       <td><strong>Speaker:</strong> Alma Nilsson (SciLifeLab/Uppsala University)</td>
     </tr>
   </tbody>
