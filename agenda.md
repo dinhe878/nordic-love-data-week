@@ -27,6 +27,12 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
           <span>Synthetic data and federated learning</span>
           <small><b>Org</b> · NTNU · UiB</small>
         </a>
+        <a class="agenda-week__event" href="#event-coderefinery">
+          <time>11:00–12:00</time>
+          <strong>CodeRefinery: Better Research Software, Together</strong>
+          <span>Practical research software development</span>
+          <small><b>Org</b> · DTU · Aalto</small>
+        </a>
         <a class="agenda-week__event" href="#event-amnesia">
           <time>12:00–13:00</time>
           <strong>Anonymizing research data with Amnesia</strong>
@@ -67,6 +73,12 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
           <span>Abuse prevention data infrastructure</span>
           <small><b>Org</b> · Karolinska</small>
         </a>
+        <a class="agenda-week__event" href="#event-good-practice">
+          <time>13:00</time>
+          <strong>Care when recording and transcribing interviews</strong>
+          <span>Digital workflows for communities</span>
+          <small><b>Org</b> · KTH</small>
+        </a>
         <a class="agenda-week__event" href="#event-trustworthy-data">
           <time>13:00–14:00</time>
           <strong>Where is the data ending up?</strong>
@@ -101,7 +113,6 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
   </div>
   <div class="agenda-week__tba">
     <strong>Dates and times to be announced</strong>
-    <a href="#event-good-practice">Good practice when recording and transcribing interviews <small><b>Org</b> · KTH</small></a>
     <a href="#event-ai-ready">AI-ready data to enable collaborations across fields <small><b>Org</b> · SciLifeLab · Uppsala</small></a>
   </div>
 </section>
@@ -131,6 +142,19 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
       </td>
       <td><strong>Speakers:</strong> Qinyi Liu (UiB) and a speaker from NTNU to be confirmed. Qinyi Liu is an Assistant Professor at the City University of Macau specializing in trustworthy AI and educational data; her research examines synthetic data and privacy-enhancing technologies.<br>
         <strong>Co-organisers:</strong> Emma (NTNU), Nivedita (UiB)</td>
+    </tr>
+    <tr id="event-coderefinery">
+      <td>11:00 - 12:00</td>
+      <td>CodeRefinery: Better Research Software, Together</td>
+      <td>Joining details to be confirmed</td>
+      <td>
+        <p>Many researchers write code as part of their work, but not everyone has had the opportunity to learn good software development practices. CodeRefinery offers free, hands-on workshops that teach practical tools and methods for developing, managing and sharing research software. This talk introduces CodeRefinery, what participants can learn from its workshops, and how it supports collaboration, reproducibility and sustainable research software development.</p>
+        <p><strong>Format:</strong> Talk<br>
+        <strong>Audience:</strong> Researchers who code and infrastructure staff interested in research software engineering training.<br>
+        <strong>Prior knowledge:</strong> None required; people familiar with the challenges of research software development may also be interested.</p>
+      </td>
+      <td><strong>Speakers:</strong> Hemanadhan Myneni, University of Iceland, and Samantha Wittke, Research Software Engineer at CSC-IT Center for Science and CodeRefinery project manager.<br>
+        <strong>Organisers:</strong> Jitka (DTU) and Enrico (Aalto)</td>
     </tr>
     <tr id="event-amnesia">
       <td>12:00 - 13:00</td>
@@ -250,6 +274,18 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
       </td>
       <td><strong>Speakers:</strong> <a href="https://ki.se/en/people/lisa-andersson">Lisa Andersson</a>, <a href="https://ki.se/en/people/maria-breide">Maria Breide</a> and <a href="https://ki.se/en/people/helena-skyllberg">Helena Skyllberg</a>, Karolinska Institutet</td>
     </tr>
+    <tr id="event-good-practice">
+      <td>13:00</td>
+      <td>Care when recording and transcribing interviews - guidance for digital workflows for communities</td>
+      <td><a href="https://kth-se.zoom.us/j/62204104266">Zoom meeting</a></td>
+      <td>
+        <p>This webinar and demo describes efforts to develop guidance for communities working with qualitative data analysis, translating high-level national policy into local community practice and encouraging community engagement in adapting the guidance.</p>
+        <p><strong>Format:</strong> Webinar with demo<br>
+        <strong>Audience:</strong> Researchers and research support staff.<br>
+        <strong>Prior knowledge:</strong> None required.</p>
+      </td>
+      <td><strong>Speaker:</strong> Rosa Lönneborg (KTH)</td>
+    </tr>
     <tr id="event-trustworthy-data">
       <td>13:00 - 14:00</td>
       <td>Where is the data ending up and how is it taken care of so I can find trustworthy data later?</td>
@@ -356,18 +392,15 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
     </tr>
   </thead>
   <tbody>
-    <tr id="event-good-practice">
-      <td>To be announced</td>
-      <td>Good practice when recording and transcribing interviews - guidance for digital workflows used in local communities</td>
-      <td>Joining details to be confirmed</td>
-      <td><strong>Description excerpt:</strong> Describing the effort of developing guidance to support communities working with qualitative data analysis. From high level national policy to something that would work for the local community practice, encouraging community engagement in adapting the guidance.</td>
-      <td><strong>Speaker:</strong> Rosa Lönneborg (KTH)</td>
-    </tr>
     <tr id="event-ai-ready">
       <td>To be announced</td>
       <td>AI-ready data to enable collaborations across fields</td>
       <td>Joining details to be confirmed</td>
-      <td>Modern machine learning methods open up opportunities for new discoveries, especially when researchers collaborate across fields. For example, a biologist may have collected a novel dataset and collaborate with an ML engineer to build new models. In this session, we will focus on AI-ready data – what it means in practice and how to prepare datasets so they can be shared, understood, and reliably used for AI applications.</td>
+      <td>
+        <p>Modern machine learning methods open up opportunities for new discoveries, especially when researchers collaborate across fields. For example, a biologist may have collected a novel dataset and collaborate with an ML engineer to build new models. In this session, we will focus on AI-ready data – what it means in practice and how to prepare datasets so they can be shared, understood, and reliably used for AI applications.</p>
+        <p><strong>Format:</strong> Webinar<br>
+        <strong>Audience:</strong> Researchers and research support staff.</p>
+      </td>
       <td><strong>Speaker:</strong> Alma Nilsson (SciLifeLab/Uppsala University)</td>
     </tr>
   </tbody>
