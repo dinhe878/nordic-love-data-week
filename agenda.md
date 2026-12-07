@@ -67,6 +67,12 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
           <span>Research data infrastructure in the age of AI</span>
           <small><b>Org</b> · UiO · RDA/NDSN</small>
         </a>
+        <a class="agenda-week__event" href="#event-this-side-up">
+          <time>11:00–11:45</time>
+          <strong>This side up</strong>
+          <span>Ontologies for safe data handling, including AI</span>
+          <small><b>Org</b> · BRIGHT · DTU</small>
+        </a>
         <a class="agenda-week__event" href="#event-dare">
           <time>12:00–12:45</time>
           <strong>Handle with extra care</strong>
@@ -80,7 +86,7 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
           <small><b>Org</b> · KTH</small>
         </a>
         <a class="agenda-week__event" href="#event-trustworthy-data">
-          <time>13:00–14:00</time>
+          <time>Time to be announced</time>
           <strong>Where is the data ending up?</strong>
           <span>Finding trustworthy data later</span>
           <small><b>Org</b> · KTH · Chalmers · SND</small>
@@ -261,6 +267,19 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
         <strong>Facilitator:</strong> Live Kvale (UiO)<br>
         <strong>Co-organisers:</strong> Research Data Alliance Norway, group for training and outreach, and Nordic Data Stewardship Network (NDSN)</td>
     </tr>
+    <tr id="event-this-side-up">
+      <td>11:00 - 11:45</td>
+      <td>This side up: Providing context through ontologies to enable safe data handling practices, including use of AI</td>
+      <td>Open meeting; <a href="https://dtudk.zoom.us/j/67611277585">Zoom meeting</a></td>
+      <td>
+        <p>Everyone wants to use AI on their research data, but without clear labels for what the data means, where it came from and who may use it, AI guesses, leading to hallucinations, wrong assumptions and misused data. Using PREFER, an open ontology for precision fermentation data, this presentation shows how ontologies give data a shared meaning that people and machines can read, keep AI answers tied to facts and sources, and flag intellectual property and access limits. It also shares practical steps institutions can take at any level of data management maturity to make careful data handling part of everyday work.</p>
+        <p><strong>Format:</strong> Presentation<br>
+        <strong>Audience:</strong> Researchers, research support staff and data management staff.<br>
+        <strong>Prior knowledge:</strong> None required.</p>
+      </td>
+      <td><strong>Speaker:</strong> Lea Sommer, Global Data Standards Project Manager at BRIGHT, focusing on making research data FAIR for cross-organizational and cross-country collaboration. She has worked in research data management in academia and industry, including biotech and pharma, and on ontologies at Novo Nordisk and BRIGHT.<br>
+        <strong>Organiser:</strong> Jitka (DTU)</td>
+    </tr>
     <tr id="event-dare">
       <td>12:00 - 12:45</td>
       <td>Handle with extra care - Lessons learned from building a research infrastructure for abuse prevention data</td>
@@ -287,7 +306,7 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
       <td><strong>Speaker:</strong> Rosa Lönneborg (KTH)</td>
     </tr>
     <tr id="event-trustworthy-data">
-      <td>13:00 - 14:00</td>
+      <td>To be announced</td>
       <td>Where is the data ending up and how is it taken care of so I can find trustworthy data later?</td>
       <td><a href="https://kth-se.zoom.us/j/62262924176">Zoom meeting</a></td>
       <td>
