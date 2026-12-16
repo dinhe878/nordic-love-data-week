@@ -86,7 +86,7 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
           <small><b>Org</b> · Karolinska</small>
         </a>
         <a class="agenda-week__event" href="#event-trustworthy-data">
-          <time>Time to be announced</time>
+          <time>13:00</time>
           <strong>Where is the data ending up?</strong>
           <span>Finding trustworthy data later</span>
           <small><b>Org</b> · KTH · Chalmers · SND</small>
@@ -306,7 +306,7 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
         <strong>Organiser:</strong> Lisa Andersson, Karolinska Institutet</td>
     </tr>
     <tr id="event-trustworthy-data">
-      <td>To be announced</td>
+      <td>13:00</td>
       <td>Where is the data ending up and how is it taken care of so I can find trustworthy data later?</td>
       <td><a href="https://kth-se.zoom.us/j/62262924176">Zoom meeting</a></td>
       <td>
