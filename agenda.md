@@ -91,6 +91,11 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
           <span>Finding trustworthy data later</span>
           <small><b>Org</b> · KTH · Chalmers · SND</small>
         </a>
+        <a class="agenda-week__event" href="#event-ai-ready">
+          <time>Time to be announced</time>
+          <strong>AI-ready data to enable collaborations across fields</strong>
+          <small><b>Speaker</b> · SciLifeLab · Uppsala</small>
+        </a>
       </section>
       <section class="agenda-week__day">
         <a class="agenda-week__day-heading" href="#thursday-11-february"><span>Thu</span><strong>11 Feb</strong></a>
@@ -116,10 +121,6 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
         </a>
       </section>
     </div>
-  </div>
-  <div class="agenda-week__tba">
-    <strong>Dates and times to be announced</strong>
-    <a href="#event-ai-ready">AI-ready data to enable collaborations across fields <small><b>Org</b> · SciLifeLab · Uppsala</small></a>
   </div>
 </section>
 
@@ -317,6 +318,17 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
       </td>
       <td><strong>Speakers:</strong> Rosa Lönneborg (KTH), Therese Tikkanen (Chalmers) and André Jernung (SND)</td>
     </tr>
+    <tr id="event-ai-ready">
+      <td>To be announced</td>
+      <td>AI-ready data to enable collaborations across fields</td>
+      <td>Joining details to be confirmed</td>
+      <td>
+        <p>Modern machine learning methods open up opportunities for new discoveries, especially when researchers collaborate across fields. For example, a biologist may have collected a novel dataset and collaborate with an ML engineer to build new models. In this session, we will focus on AI-ready data – what it means in practice and how to prepare datasets so they can be shared, understood, and reliably used for AI applications.</p>
+        <p><strong>Format:</strong> Webinar<br>
+        <strong>Audience:</strong> Researchers and research support staff.</p>
+      </td>
+      <td><strong>Speaker:</strong> Alma Nilsson (SciLifeLab/Uppsala University)</td>
+    </tr>
   </tbody>
 </table>
 
@@ -397,30 +409,3 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
 </table>
 
 ---
-
-## Dates and times to be announced
-
-<table class="agenda">
-  <thead>
-    <tr>
-      <th>Time (CET)</th>
-      <th>Activity</th>
-      <th>Where to go</th>
-      <th>Event details</th>
-      <th>Organisers/Speakers</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr id="event-ai-ready">
-      <td>To be announced</td>
-      <td>AI-ready data to enable collaborations across fields</td>
-      <td>Joining details to be confirmed</td>
-      <td>
-        <p>Modern machine learning methods open up opportunities for new discoveries, especially when researchers collaborate across fields. For example, a biologist may have collected a novel dataset and collaborate with an ML engineer to build new models. In this session, we will focus on AI-ready data – what it means in practice and how to prepare datasets so they can be shared, understood, and reliably used for AI applications.</p>
-        <p><strong>Format:</strong> Webinar<br>
-        <strong>Audience:</strong> Researchers and research support staff.</p>
-      </td>
-      <td><strong>Speaker:</strong> Alma Nilsson (SciLifeLab/Uppsala University)</td>
-    </tr>
-  </tbody>
-</table>
