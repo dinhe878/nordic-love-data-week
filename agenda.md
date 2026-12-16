@@ -151,7 +151,7 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
     <tr id="event-coderefinery">
       <td>11:00 - 12:00</td>
       <td>CodeRefinery: Better Research Software, Together</td>
-      <td>Joining details to be confirmed</td>
+      <td><a href="https://eu01web.zoom.us/j/63415782656">Zoom meeting</a></td>
       <td>
         <p>Many researchers write code as part of their work, but not everyone has had the opportunity to learn good software development practices. CodeRefinery offers free, hands-on workshops that teach practical tools and methods for developing, managing and sharing research software. This talk introduces CodeRefinery, what participants can learn from its workshops, and how it supports collaboration, reproducibility and sustainable research software development.</p>
         <p><strong>Format:</strong> Talk<br>
