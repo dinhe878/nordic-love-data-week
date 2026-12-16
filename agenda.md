@@ -100,6 +100,12 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
           <span>Digital workflows for communities</span>
           <small><b>Org</b> · KTH</small>
         </a>
+        <a class="agenda-week__event" href="#event-ki-publishing">
+          <time>12:15–13:15</time>
+          <strong>Publishing sensitive data</strong>
+          <span>Karolinska Institutet Data Repository</span>
+          <small><b>Org</b> · Karolinska</small>
+        </a>
         <a class="agenda-week__event" href="#event-sudan-collection">
           <time>13:30–14:00</time>
           <strong>FAIR &amp; CARE and the Sudan collection</strong>
@@ -110,15 +116,6 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
           <strong>Care of digital twins</strong>
           <span>Living cultural craft heritage</span>
           <small><b>Org</b> · OsloMet · UiB</small>
-        </a>
-      </section>
-      <section class="agenda-week__day">
-        <a class="agenda-week__day-heading" href="#friday-12-february"><span>Fri</span><strong>12 Feb</strong></a>
-        <a class="agenda-week__event" href="#event-ki-publishing">
-          <time>12:15–13:15</time>
-          <strong>Publishing sensitive data</strong>
-          <span>Karolinska Institutet Data Repository</span>
-          <small><b>Org</b> · Karolinska</small>
         </a>
       </section>
     </div>
@@ -305,7 +302,8 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
         <strong>Audience:</strong> Researchers and doctoral students working with sensitive research data.<br>
         <strong>Prior knowledge:</strong> None required.</p>
       </td>
-      <td><strong>Speakers:</strong> <a href="https://ki.se/en/people/lisa-andersson">Lisa Andersson</a>, <a href="https://ki.se/en/people/maria-breide">Maria Breide</a> and <a href="https://ki.se/en/people/helena-skyllberg">Helena Skyllberg</a>, Karolinska Institutet</td>
+      <td><strong>Speakers:</strong> <a href="https://ki.se/en/people/lisa-andersson">Lisa Andersson</a>, <a href="https://ki.se/en/people/maria-breide">Maria Breide</a> and <a href="https://ki.se/en/people/helena-skyllberg">Helena Skyllberg</a>, Karolinska Institutet<br>
+        <strong>Organiser:</strong> Lisa Andersson, Karolinska Institutet</td>
     </tr>
     <tr id="event-trustworthy-data">
       <td>To be announced</td>
@@ -349,6 +347,19 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
       </td>
       <td><strong>Speaker:</strong> Rosa Lönneborg (KTH)</td>
     </tr>
+    <tr id="event-ki-publishing">
+      <td>12:15 - 13:15</td>
+      <td>To publish sensitive data in the Karolinska Institutet Data Repository - challenges and opportunities</td>
+      <td><a href="https://ki-se.zoom.us/j/68874023367">Zoom meeting</a></td>
+      <td>
+        <p>Do you need to publish your data? This lunch webinar gives an overview of how researchers and doctoral students at Karolinska Institutet can publish research data in the university's institutional repository. It covers publishing data as open access as well as options for sensitive data that cannot be made openly available.</p>
+        <p>Publishers and funders often require a reference to the research data underlying a published article. The underlying data may also be requested during peer review.</p>
+        <p><strong>Format:</strong> Lunch webinar<br>
+        <strong>Audience:</strong> Researchers and doctoral students at Karolinska Institutet.</p>
+      </td>
+      <td><strong>Speaker:</strong> Helena Eckerbom, Karolinska Institutet<br>
+        <strong>Organiser:</strong> Lisa Andersson, Karolinska Institutet</td>
+    </tr>
     <tr id="event-sudan-collection">
       <td>13:30 - 14:00</td>
       <td>FAIR &amp; CARE in making accessible critically vulnerable cultural heritage - The case of the Sudan collection</td>
@@ -376,36 +387,6 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
       <td><strong>Speaker:</strong> Camilla Holm Soelseth, research librarian at OsloMet and part of the team digitizing its historical collection. She holds a PhD in library and information science, focusing on digital methods and digital humanities, and is interested in preserving and disseminating living folk culture as digital culture.<br>
         <strong>Facilitator:</strong> Nivedita Gangopadhyay<br>
         <strong>Organisers:</strong> Nivedita Gangopadhyay and Emma Josefin Ölander Aadland, Digital Labs, University Library, University of Bergen</td>
-    </tr>
-  </tbody>
-</table>
-
----
-
-## Friday 12 February
-
-<table class="agenda">
-  <thead>
-    <tr>
-      <th>Time (CET)</th>
-      <th>Activity</th>
-      <th>Where to go</th>
-      <th>Event details</th>
-      <th>Organisers/Speakers</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr id="event-ki-publishing">
-      <td>12:15 - 13:15</td>
-      <td>To publish sensitive data in the Karolinska Institutet Data Repository - challenges and opportunities</td>
-      <td><a href="https://ki-se.zoom.us/j/68874023367">Zoom meeting</a></td>
-      <td>
-        <p>Do you need to publish your data? This lunch webinar gives an overview of how researchers and doctoral students at Karolinska Institutet can publish research data in the university's institutional repository. It covers publishing data as open access as well as options for sensitive data that cannot be made openly available.</p>
-        <p>Publishers and funders often require a reference to the research data underlying a published article. The underlying data may also be requested during peer review.</p>
-        <p><strong>Format:</strong> Lunch webinar<br>
-        <strong>Audience:</strong> Researchers and doctoral students at Karolinska Institutet.</p>
-      </td>
-      <td><strong>Speaker:</strong> Helena Eckerbom, Karolinska Institutet</td>
     </tr>
   </tbody>
 </table>
