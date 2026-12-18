@@ -118,6 +118,19 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
           <small><b>Org</b> · OsloMet - UiB - Digital lab / RDA</small>
         </a>
       </section>
+      <section class="agenda-week__day">
+        <a class="agenda-week__day-heading" href="#friday-12-february"><span>Fri</span><strong>12 Feb</strong></a>
+        <a class="agenda-week__event" href="#event-research-integrity-ai">
+          <time>10:00–11:00</time>
+          <strong>Research Integrity and AI (hype)</strong>
+          <small><b>Org</b> · Aalto University</small>
+        </a>
+        <a class="agenda-week__event" href="#event-ai-data-management-assistant">
+          <time>11:00–11:30</time>
+          <strong>Planning research data management with AI</strong>
+          <small><b>Org</b> · Aalto University</small>
+        </a>
+      </section>
     </div>
   </div>
 </section>
@@ -387,6 +400,48 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
       <td><strong>Speaker:</strong> Camilla Holm Soelseth, research librarian at OsloMet and part of the team digitizing its historical collection. She holds a PhD in library and information science, focusing on digital methods and digital humanities, and is interested in preserving and disseminating living folk culture as digital culture.<br>
         <strong>Facilitator:</strong> Nivedita Gangopadhyay<br>
         <strong>Organisers:</strong> Nivedita Gangopadhyay and Emma Josefin Ölander Aadland, Digital Labs, University Library, University of Bergen</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+## Friday 12 February
+
+<table class="agenda">
+  <thead>
+    <tr>
+      <th>Time (CET)</th>
+      <th>Activity</th>
+      <th>Where to go</th>
+      <th>Event details</th>
+      <th>Organisers/Speakers</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr id="event-research-integrity-ai">
+      <td>10:00 - 11:00</td>
+      <td>Research Integrity and AI (hype)</td>
+      <td><a href="https://aalto.zoom.us/j/69830143932">Zoom meeting</a></td>
+      <td>
+        <p>Who hasn't felt overwhelmed trying to keep up with the latest AI tools? Whether you are a researcher or a research support expert, the fear of missing out can be real, but more relevant is the fear of "doing something wrong" or "giving the wrong advice". Luckily, the core principles of research integrity did not really need to change because of the AI hype. What is needed, however, is the ongoing discussion about accepted research practices and what is considered the good, the bad, and the ugly. In this short overview of research integrity and AI, I will cover the most recent trends and directions in research policy. The practices are still evolving, but the core principles of research integrity can always be the guiding light when we are lost in the darkness of the AI hype.</p>
+        <p><strong>Format:</strong> Presentation<br>
+        <strong>Audience:</strong> Researchers, research support staff and data management staff<br>
+        <strong>Prior knowledge:</strong> None</p>
+      </td>
+      <td><strong>Speaker:</strong> Enrico Glerean, staff scientist at Aalto University, expert at the Support Pool of Experts of the European Data Protection Board, and member of the EU AI Act Advisory forum.</td>
+    </tr>
+    <tr id="event-ai-data-management-assistant">
+      <td>11:00 - 11:30</td>
+      <td>Planning research data management with AI</td>
+      <td><a href="https://aalto.zoom.us/j/69830143932">Zoom meeting</a></td>
+      <td>
+        <p>Aalto University's Data Agents team developed an AI Data Management Assistant: a system prompt that turns a general LLM chatbot into a guided planning conversation about research data. It interviews the user about their project, data types and role; gives guidance on storage, personal data, ethics, licensing, repositories and funder requirements; routes sensitive topics to the right human service; and produces draft notes ready for the institutional DMP tool. This effort aims to use AI tools to help researchers with their data management plans and bring the right services to their attention when they need them most, and it can be transferred to other organisations. Learn more about how to use this tool, along with its limitations and risks, and the critical points to raise when teaching researchers to use AI for RDM.</p>
+        <p><strong>Format:</strong> Presentation<br>
+        <strong>Audience:</strong> Researchers, research support staff and data management staff<br>
+        <strong>Prior knowledge:</strong> None</p>
+      </td>
+      <td><strong>Speaker:</strong> Pedro Silva, Research Software Engineer and Data Agent at Aalto University, supporting researchers with scientific software development, high-performance computing on the Triton cluster, research data management, and AI tooling.</td>
     </tr>
   </tbody>
 </table>
