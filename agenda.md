@@ -109,13 +109,13 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
         <a class="agenda-week__event" href="#event-sudan-collection">
           <time>13:30–14:00</time>
           <strong>FAIR &amp; CARE and the Sudan collection</strong>
-          <small><b>Org</b> · UiB</small>
+          <small><b>Org</b> · UiB - Digital lab / RDA</small>
         </a>
         <a class="agenda-week__event" href="#event-digital-twins">
           <time>14:00–14:30</time>
           <strong>Care of digital twins</strong>
           <span>Living cultural craft heritage</span>
-          <small><b>Org</b> · OsloMet · UiB</small>
+          <small><b>Org</b> · OsloMet - UiB - Digital lab / RDA</small>
         </a>
       </section>
     </div>
